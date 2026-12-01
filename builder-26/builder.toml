@@ -19,7 +19,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 
 [[buildpacks]]
   id = "heroku/deb-packages"
-  uri = "docker://docker.io/heroku/buildpack-deb-packages@sha256:26ed5433a8b941037022bb239564197da931818e6316c965dd2d2b9a9019d2f1"
+  uri = "docker://docker.io/heroku/buildpack-deb-packages@sha256:01dcfc617b7df6785f45b257d99ac959dfc5097840e561b556817b5a9d9b09fe"
 
 [[buildpacks]]
   id = "heroku/dotnet"
@@ -60,7 +60,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/python"
@@ -73,7 +73,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/nodejs"
@@ -94,7 +94,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/java"
@@ -107,7 +107,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/scala"
@@ -120,7 +120,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/go"
@@ -133,7 +133,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/php"
@@ -146,7 +146,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/dotnet"
@@ -160,7 +160,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 [[order]]
   [[order.group]]
     id = "heroku/deb-packages"
-    version = "1.0.2"
+    version = "1.0.3"
     optional = true
   [[order.group]]
     id = "heroku/nodejs"
