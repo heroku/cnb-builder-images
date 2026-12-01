@@ -35,7 +35,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:24"]
 
 [[buildpacks]]
   id = "heroku/nodejs"
-  uri = "docker://docker.io/heroku/buildpack-nodejs@sha256:c40ae5e5c80b356a056e4bda050b42a57ddaf8d1fb19eb9a5bac76626c3ee7f9"
+  uri = "docker://docker.io/heroku/buildpack-nodejs@sha256:21515c2ce38d22fba417af6e37d201898ee701dc20e9a79a284e957e19df27fc"
 
 [[buildpacks]]
   id = "heroku/php"
@@ -77,7 +77,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:24"]
     optional = true
   [[order.group]]
     id = "heroku/nodejs"
-    version = "5.9.2"
+    version = "5.9.3"
     optional = true
   [[order.group]]
     id = "heroku/jvm"
@@ -164,7 +164,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:24"]
     optional = true
   [[order.group]]
     id = "heroku/nodejs"
-    version = "5.9.2"
+    version = "5.9.3"
   [[order.group]]
     id = "heroku/procfile"
     version = "4.2.5"
