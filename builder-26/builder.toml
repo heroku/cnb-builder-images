@@ -47,7 +47,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
 
 [[buildpacks]]
   id = "heroku/python"
-  uri = "docker://docker.io/heroku/buildpack-python@sha256:62d415f7773dea984cd411e02563b9eba151d4e992b5cd71ea2544590095b813"
+  uri = "docker://docker.io/heroku/buildpack-python@sha256:2e4d738c474351132229ae90b85cc97f57da7855624e4aa16bd29abcbb0d0508"
 
 [[buildpacks]]
   id = "heroku/ruby"
@@ -64,7 +64,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:26"]
     optional = true
   [[order.group]]
     id = "heroku/python"
-    version = "7.1.0"
+    version = "7.1.1"
   [[order.group]]
     id = "heroku/procfile"
     version = "4.2.5"
