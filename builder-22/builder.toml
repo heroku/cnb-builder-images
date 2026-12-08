@@ -27,7 +27,7 @@ version = "0.21.30"
 
 [[buildpacks]]
   id = "heroku/dotnet"
-  uri = "docker://docker.io/heroku/buildpack-dotnet@sha256:077c909ab015b175f190454a4c62744d8bae460224374d1172aeee7d2d4fe2f8"
+  uri = "docker://docker.io/heroku/buildpack-dotnet@sha256:e96772e23d6bcf3f2224bdce4936df1c0b483cacde33c52aa09964ad44b4dbdc"
 
 [[buildpacks]]
   id = "heroku/go"
@@ -172,7 +172,7 @@ version = "0.21.30"
     optional = true
   [[order.group]]
     id = "heroku/dotnet"
-    version = "1.3.0"
+    version = "1.3.1"
   [[order.group]]
     id = "heroku/procfile"
     version = "4.2.5"
