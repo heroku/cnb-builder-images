@@ -27,7 +27,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:24"]
 
 [[buildpacks]]
   id = "heroku/go"
-  uri = "docker://docker.io/heroku/buildpack-go@sha256:79a9c5a22e72bb3b3ec0b8b902587c67473b62bd2274d773d51344c692a91090"
+  uri = "docker://docker.io/heroku/buildpack-go@sha256:76c86d12fbdc7abbf0102092db1cce9c3a87050d6805e6ff9139f97dee1e9453"
 
 [[buildpacks]]
   id = "heroku/java"
@@ -124,7 +124,7 @@ mirrors = ["public.ecr.aws/heroku/heroku:24"]
     optional = true
   [[order.group]]
     id = "heroku/go"
-    version = "4.1.4"
+    version = "4.2.0"
   [[order.group]]
     id = "heroku/procfile"
     version = "4.2.5"
