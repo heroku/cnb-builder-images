@@ -39,7 +39,7 @@ version = "0.21.32"
 
 [[buildpacks]]
   id = "heroku/nodejs"
-  uri = "docker://docker.io/heroku/buildpack-nodejs@sha256:24e0ea92e748d82494495dbe2957d725b827d6ee86f704283f6305c6b9b65efe"
+  uri = "docker://docker.io/heroku/buildpack-nodejs@sha256:fee9e62fda254e2a2c84b4ad545cfdb97a24cb86fe8a92e4eada61fb0a76b8b4"
 
 [[buildpacks]]
   id = "heroku/php"
@@ -84,7 +84,7 @@ version = "0.21.32"
     optional = true
   [[order.group]]
     id = "heroku/nodejs"
-    version = "5.9.4"
+    version = "5.9.5"
     optional = true
   [[order.group]]
     id = "heroku/jvm"
@@ -189,7 +189,7 @@ version = "0.21.32"
     optional = true
   [[order.group]]
     id = "heroku/nodejs"
-    version = "5.9.4"
+    version = "5.9.5"
   [[order.group]]
     id = "heroku/procfile"
     version = "4.2.5"
